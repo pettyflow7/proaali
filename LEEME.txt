@@ -1,0 +1,17 @@
+PROALIT - Sitio web actualizado con el Catálogo 2026
+
+Incluye páginas Inicio, Catálogo, Nosotros y Contacto; estilos compartidos; JavaScript; logotipo e imágenes de las páginas de producto del catálogo PDF.
+
+El catálogo web incorpora las líneas: Sazonadores, Extrusados, Fritos, Extrusados premium, Cereales, Mermeladas y Horneados. Las fichas incluyen las presentaciones, cantidades por paquete/caja y precios tal como aparecen en el PDF PROALIT 2026.
+
+IMPORTANTE: los precios se transcribieron del documento y deben ser confirmados por PROALIT antes de publicar, pues pueden cambiar. En panetones el PDF no indica precio. Las imágenes son las láminas oficiales del catálogo, no fotografías aisladas de producto.
+
+El formulario de contacto permanece deshabilitado hasta que PROALIT autorice un correo o WhatsApp comercial. En script.js, dentro de setupContactForm(), completar EMAIL o WHATSAPP con el dato oficial.
+
+Prueba: descomprime todo el ZIP manteniendo assets/; abre index.html; comprueba menú móvil, filtros, búsqueda con y sin tildes y enlaces.
+
+
+ACTUALIZACIÓN DE DICIEMBRE 2026
+- Las imágenes de productos se ajustan dentro de marcos uniformes con object-fit: contain; no se deforman ni se recortan.
+- El carrito permite seleccionar presentación, cantidad, editar cantidades, quitar artículos y copiar el resumen del pedido.
+- El carrito no procesa pagos ni envía pedidos automáticamente. Para habilitar envío directo, se debe proporcionar y validar el WhatsApp o correo oficial del área comercial.
